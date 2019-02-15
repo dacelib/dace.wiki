@@ -6,7 +6,7 @@ In addition to the ASCII representation, there is also a binary representation w
 ### Example
 
 ```
-#include "DA/dace.h"
+#include <dace/dace.h>
 #include <fstream>
 
 using namespace std;
