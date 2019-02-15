@@ -10,7 +10,7 @@ To use the pre-built release packages of the DACE, you need to install the follo
 Only if you want to build your own DACE installer packages you also need to install this:
 * [NSIS](https://nsis.sourceforge.io/Download) (NSIS 3.04)
 
-If you want to use Git to track this repository to always have the latest versions ("bleeding edge") of the DACE code, or if you just want to use it to track your own project, you also need a Git client. Possible options (choose *one* fo these):
+If you want to use Git to track this repository to always have the latest versions ("bleeding edge") of the DACE code, or if you just want to use it to track your own project, you also need a Git client. Possible options (choose *one* of these):
 * [GitHub Desktop](https://desktop.github.com/) (GitHub Desktop 1.62)
 * [SourceTree](https://www.sourcetreeapp.com/) (SourceTree 3.1)
 * [Git](https://git-scm.com/downloads) (Git 2.20.1)
