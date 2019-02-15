@@ -35,7 +35,7 @@ In you code, you start by including the DACE static library headers using the li
 ```
 #include <dace/dace_s.h>
 ```
-See [DACE Headers](DACE Headers) for more information on the DACE header files to use in your project.
+See [DACE Headers](DACE-Headers) for more information on the DACE header files to use in your project.
 
 To build your project, start the CMake GUI program, select the source folder (where you put the CMakeList.txt file), and create another Folder named "build" in it to be used as the build folder. Then "Configure" your project, which should check for your compilers and find the DACE. Once done, use the "Generate" button to generate a VisualStudio project file, and finally click the "Open Project" button to start VisualStudio and build your project in there. For more information on the process, refer to the CMake and VisualStudio documentation.
 
