@@ -3,9 +3,9 @@
 To start a new project using the DACE, you first create a CMakeList.txt file for it. The DACE installer made sure to tell your CMake installation about where to find the DACE, so all you need in your CMakeList.txt file to get started is
 
 ```
-cmake_minimum_required (VERSION 2.8.4)
+cmake_minimum_required (VERSION 3.6)
 project(MyProjectName CXX)
-find_package(dace 2.0.0 REQUIRED)
+find_package(dace 2.0.1 REQUIRED)
 
 add_executable(MyDAProject driver.cpp logic.cpp magic.cpp)
 target_link_libraries(MyDAProject PUBLIC dace::dace_s)
@@ -26,13 +26,12 @@ To build your new CMake project, all you need to do is run CMake to generate the
 ```
 cd path/to/your/project
 mkdir build
-cd build
-cmake ..
-make
+cmake -S path/to/your/project -B build
+cmake --build build/
 ```
 After everything is complete, you should have the executable(s) you defined in the CMakeList.txt file ready for testing in your build directory.
 
 If you get compile errors in your code, you have to fix them and then simply re-issue the ```make``` command in the build folder to restart the build process. 
 
 ## How to use DA
-Now that you have mastered the technicalities of compiling and linking with the DACE on your system, it is time to learn about what DA can do for you. Head over to the tutorials in the [Tutorials folder](https://github.com/dacelib/dace/tree/master/Tutorials) and have a look at the PDF file in each of the Tutorials. These give you a quick overview of various DA functionality and how to use it in the DACE.
+Now that you have mastered the technicalities of compiling and linking with the DACE on your system, it is time to learn about what DA can do for you. Head over to the tutorials in the [Tutorials Repository](https://github.com/dacelib/dace-tutorials) and have a look at the PDF file in each of the Tutorials. These give you a quick overview of various DA functionality and how to use it in the DACE.

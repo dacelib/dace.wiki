@@ -1,4 +1,4 @@
-# Windows
+# Windows (outdated)
 Building and using the DACE library on Windows is a bit different from Mac OS X or Linux. On this page we collect some information on how to use the DACE with Windows.
 
 ## Requirements
